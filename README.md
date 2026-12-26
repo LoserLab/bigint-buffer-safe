@@ -1,5 +1,7 @@
 # bigint-buffer-safe
 
+> *Archived. This tool is no longer maintained, and the chain or packages it checks may have changed since its last update. Kept here for reference.*
+
 <p align="center">
   <img src="social/heathen-bigint-buffer-safe-card.png" alt="bigint-buffer-safe" width="100%">
 </p>
